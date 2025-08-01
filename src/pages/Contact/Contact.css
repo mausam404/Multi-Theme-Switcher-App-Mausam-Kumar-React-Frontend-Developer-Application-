@@ -1,0 +1,323 @@
+/* Contact Page Base Styles */
+.contact-page {
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+.contact-section {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.contact-button {
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.info-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin: 3rem 0;
+  padding: 0 1rem;
+}
+
+.info-card {
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.info-card h3 {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.info-card p {
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* Theme 1 - Minimalist Light */
+.contact-page.theme-theme1 {
+  background-color: #ffffff;
+  color: #333333;
+  font-family: 'Inter', sans-serif;
+}
+
+.contact-page.theme-theme1 .page-container {
+  padding: 4rem 2rem;
+}
+
+.contact-page.theme-theme1 .page-title {
+  color: #1a1a1a;
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.contact-page.theme-theme1 .page-description {
+  color: #666666;
+  font-weight: 400;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact-page.theme-theme1 .contact-button {
+  background-color: #dc3545;
+  color: #ffffff;
+  border: 2px solid #dc3545;
+}
+
+.contact-page.theme-theme1 .contact-button:hover {
+  background-color: #c82333;
+  border-color: #c82333;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(220, 53, 69, 0.3);
+}
+
+.contact-page.theme-theme1 .section-title {
+  color: #1a1a1a;
+  font-weight: 500;
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.contact-page.theme-theme1 .info-card {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.contact-page.theme-theme1 .info-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.contact-page.theme-theme1 .info-card h3 {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.contact-page.theme-theme1 .info-card p {
+  color: #666666;
+}
+
+/* Theme 2 - Professional Dark */
+.contact-page.theme-theme2 {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  font-family: 'Georgia', serif;
+}
+
+.contact-page.theme-theme2 .page-container {
+  padding: 3rem 2rem;
+}
+
+.contact-page.theme-theme2 .page-title {
+  color: #ffffff;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0.02em;
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.contact-page.theme-theme2 .page-description {
+  color: #cccccc;
+  font-weight: 400;
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact-page.theme-theme2 .contact-button {
+  background-color: #ffd700;
+  color: #1a1a1a;
+  border: 2px solid #ffd700;
+  font-family: 'Georgia', serif;
+}
+
+.contact-page.theme-theme2 .contact-button:hover {
+  background-color: #ffed4e;
+  border-color: #ffed4e;
+  transform: translateX(4px);
+  box-shadow: 0 4px 8px rgba(255, 215, 0, 0.3);
+}
+
+.contact-page.theme-theme2 .section-title {
+  color: #ffffff;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.contact-page.theme-theme2 .info-card {
+  background-color: #2d2d2d;
+  border: 1px solid #444444;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.contact-page.theme-theme2 .info-card:hover {
+  transform: translateX(8px);
+  box-shadow: 0 6px 16px rgba(255, 215, 0, 0.2);
+  border-color: #ffd700;
+}
+
+.contact-page.theme-theme2 .info-card h3 {
+  color: #ffd700;
+  font-family: 'Georgia', serif;
+  font-style: italic;
+}
+
+.contact-page.theme-theme2 .info-card p {
+  color: #cccccc;
+  font-family: 'Georgia', serif;
+}
+
+/* Theme 3 - Vibrant Creative */
+.contact-page.theme-theme3 {
+  background: linear-gradient(45deg, #96ceb4, #feca57, #ff6b6b, #4ecdc4, #45b7d1);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+  color: #ffffff;
+  font-family: 'Fredoka One', cursive;
+}
+
+.contact-page.theme-theme3 .page-container {
+  padding: 2rem;
+  transform: rotate(-0.5deg);
+}
+
+.contact-page.theme-theme3 .contact-section {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 25px;
+  padding: 3rem;
+  backdrop-filter: blur(10px);
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  transform: rotate(0.5deg);
+}
+
+.contact-page.theme-theme3 .page-title {
+  color: #ffffff;
+  font-weight: 400;
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+  transform: rotate(-1deg);
+}
+
+.contact-page.theme-theme3 .page-description {
+  color: #ffffff;
+  font-weight: 400;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.contact-page.theme-theme3 .contact-button {
+  background: linear-gradient(135deg, #ffeb3b, #e91e63);
+  color: #333333;
+  border: 3px solid #ffffff;
+  font-family: 'Fredoka One', cursive;
+  border-radius: 25px;
+  box-shadow: 0 4px 15px rgba(233, 30, 99, 0.4);
+}
+
+.contact-page.theme-theme3 .contact-button:hover {
+  background: linear-gradient(135deg, #ffc107, #c2185b);
+  transform: rotate(2deg) scale(1.1);
+  box-shadow: 0 8px 25px rgba(194, 24, 91, 0.6);
+}
+
+.contact-page.theme-theme3 .section-title {
+  color: #ffffff;
+  font-weight: 400;
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  transform: rotate(0.5deg);
+}
+
+.contact-page.theme-theme3 .info-card {
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  transform: rotate(-0.5deg);
+}
+
+.contact-page.theme-theme3 .info-card:hover {
+  transform: rotate(1deg) scale(1.05);
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.5);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.contact-page.theme-theme3 .info-card h3 {
+  color: #ffffff;
+  font-family: 'Fredoka One', cursive;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.contact-page.theme-theme3 .info-card p {
+  color: #ffffff;
+  font-family: 'Pacifico', cursive;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .contact-page.theme-theme1 .page-title {
+    font-size: 2.5rem;
+  }
+
+  .contact-page.theme-theme1 .page-description {
+    font-size: 1.1rem;
+  }
+
+  .contact-page.theme-theme1 .section-title {
+    font-size: 1.75rem;
+  }
+
+  .info-cards {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin: 2rem 0;
+  }
+
+  .info-card {
+    padding: 1.5rem;
+  }
+
+  .info-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .info-card p {
+    font-size: 0.95rem;
+  }
+}

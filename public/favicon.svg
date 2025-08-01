@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="themeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6b6b;stop-opacity:1" />
+      <stop offset="33%" style="stop-color:#4ecdc4;stop-opacity:1" />
+      <stop offset="66%" style="stop-color:#ffd93d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a8e6cf;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="innerGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0.3" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Main circle background -->
+  <circle cx="50" cy="50" r="45" fill="url(#themeGradient)" stroke="#333" stroke-width="2"/>
+  
+  <!-- Inner design representing theme switching -->
+  <circle cx="50" cy="50" r="35" fill="none" stroke="#fff" stroke-width="2" opacity="0.8"/>
+  
+  <!-- Three theme dots -->
+  <circle cx="35" cy="30" r="6" fill="#fff" stroke="#333" stroke-width="1">
+    <animate attributeName="fill" values="#fff;#ff6b6b;#fff" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="65" cy="30" r="6" fill="#fff" stroke="#333" stroke-width="1">
+    <animate attributeName="fill" values="#fff;#4ecdc4;#fff" dur="3s" repeatCount="indefinite" begin="1s"/>
+  </circle>
+  <circle cx="50" cy="70" r="6" fill="#fff" stroke="#333" stroke-width="1">
+    <animate attributeName="fill" values="#fff;#ffd93d;#fff" dur="3s" repeatCount="indefinite" begin="2s"/>
+  </circle>
+  
+  <!-- Central theme switcher icon -->
+  <text x="50" y="58" font-family="Arial, sans-serif" font-size="16" fill="#333" text-anchor="middle" font-weight="bold">🎨</text>
+  
+  <!-- Connecting lines -->
+  <line x1="35" y1="36" x2="50" y2="52" stroke="#fff" stroke-width="2" opacity="0.6"/>
+  <line x1="65" y1="36" x2="50" y2="52" stroke="#fff" stroke-width="2" opacity="0.6"/>
+  <line x1="50" y1="64" x2="50" y2="52" stroke="#fff" stroke-width="2" opacity="0.6"/>
+</svg>

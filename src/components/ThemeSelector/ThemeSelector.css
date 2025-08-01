@@ -1,0 +1,212 @@
+/* Theme Selector Base Styles */
+.theme-selector {
+  position: relative;
+  display: inline-block;
+}
+
+.theme-selector-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+  font-weight: 500;
+  min-width: 140px;
+  justify-content: space-between;
+}
+
+.theme-selector-text {
+  flex: 1;
+  text-align: left;
+}
+
+.theme-selector-arrow {
+  transition: transform 0.3s ease;
+  font-size: 0.8rem;
+}
+
+.theme-selector-arrow.open {
+  transform: rotate(180deg);
+}
+
+.theme-selector-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 280px;
+  border-radius: 4px;
+  overflow: hidden;
+  z-index: 1001;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.theme-option {
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  background: none;
+}
+
+.theme-option-name {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.theme-option-description {
+  display: block;
+  font-size: 0.8rem;
+  opacity: 0.9;
+  line-height: 1.3;
+}
+
+/* Theme 1 - Minimalist Light */
+.theme-selector.theme-theme1 .theme-selector-button {
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  color: #333333;
+  font-family: 'Inter', sans-serif;
+}
+
+.theme-selector.theme-theme1 .theme-selector-button:hover {
+  background-color: #e9ecef;
+  border-color: #adb5bd;
+}
+
+.theme-selector.theme-theme1 .theme-selector-dropdown {
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.theme-selector.theme-theme1 .theme-option {
+  color: #333333;
+  font-family: 'Inter', sans-serif;
+}
+
+.theme-selector.theme-theme1 .theme-option:hover {
+  background-color: #f8f9fa;
+}
+
+.theme-selector.theme-theme1 .theme-option.active {
+  background-color: #e3f2fd;
+  color: #007bff;
+}
+
+/* Theme 2 - Professional Dark */
+.theme-selector.theme-theme2 .theme-selector-button {
+  background-color: #2a2a2a;
+  border: 1px solid #444444;
+  color: #ffffff;
+  font-family: 'Georgia', serif;
+}
+
+.theme-selector.theme-theme2 .theme-selector-button:hover {
+  background-color: #333333;
+  border-color: #555555;
+}
+
+.theme-selector.theme-theme2 .theme-selector-dropdown {
+  background-color: #1a1a1a;
+  border: 1px solid #444444;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.theme-selector.theme-theme2 .theme-option {
+  color: #ffffff;
+  font-family: 'Georgia', serif;
+}
+
+.theme-selector.theme-theme2 .theme-option:hover {
+  background-color: #2a2a2a;
+}
+
+.theme-selector.theme-theme2 .theme-option.active {
+  background-color: #333333;
+  color: #ffd700;
+}
+
+/* Theme 3 - Vibrant Creative */
+.theme-selector.theme-theme3 .theme-selector-button {
+  background: linear-gradient(135deg, #ff6b6b, #4ecdc4);
+  border: 2px solid #ffeb3b;
+  color: #ffffff;
+  font-family: 'Fredoka One', cursive;
+  border-radius: 20px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.theme-selector.theme-theme3 .theme-selector-button:hover {
+  background: linear-gradient(135deg, #ff5252, #26a69a);
+  border-color: #ffc107;
+  transform: scale(1.05);
+}
+
+.theme-selector.theme-theme3 .theme-selector-dropdown {
+  background: linear-gradient(135deg, #ff6b6b, #4ecdc4, #45b7d1);
+  border: 2px solid #ffeb3b;
+  box-shadow: 0 8px 20px rgba(255, 107, 107, 0.4);
+  border-radius: 15px;
+}
+
+.theme-selector.theme-theme3 .theme-option {
+  color: #ffffff;
+  font-family: 'Fredoka One', cursive;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  margin: 0.25rem;
+}
+
+.theme-selector.theme-theme3 .theme-option:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: scale(1.02);
+}
+
+.theme-selector.theme-theme3 .theme-option.active {
+  background-color: rgba(255, 235, 59, 0.3);
+  color: #ffeb3b;
+  transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .theme-selector-button {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+    min-width: 120px;
+  }
+
+  .theme-selector-dropdown {
+    min-width: 250px;
+  }
+
+  .theme-option {
+    padding: 0.8rem;
+  }
+
+  .theme-option-name {
+    font-size: 0.9rem;
+  }
+
+  .theme-option-description {
+    font-size: 0.75rem;
+  }
+}

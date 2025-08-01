@@ -1,0 +1,255 @@
+/* Header Base Styles */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  height: 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.logo-section {
+  flex-shrink: 0;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo-icon {
+  font-size: 1.5rem;
+}
+
+.logo-text {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.navigation {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item {
+  position: relative;
+}
+
+.nav-link {
+  display: block;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+}
+
+.theme-selector-container {
+  flex-shrink: 0;
+}
+
+/* Theme 1 - Minimalist Light */
+.header.theme-theme1 {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header.theme-theme1 .logo-text {
+  color: #333333;
+  font-family: 'Inter', sans-serif;
+}
+
+.header.theme-theme1 .logo-icon {
+  color: #007bff;
+}
+
+.header.theme-theme1 .nav-link {
+  color: #666666;
+  font-family: 'Inter', sans-serif;
+}
+
+.header.theme-theme1 .nav-link:hover,
+.header.theme-theme1 .nav-link:focus {
+  color: #007bff;
+  background-color: #f8f9fa;
+  outline: none;
+}
+
+.header.theme-theme1 .nav-link:focus-visible {
+  outline: 2px solid #007bff;
+  outline-offset: 2px;
+}
+
+.header.theme-theme1 .nav-link.active {
+  color: #007bff;
+  background-color: #e3f2fd;
+}
+
+/* Theme 2 - Professional Dark */
+.header.theme-theme2 {
+  background-color: #1a1a1a;
+  border-bottom: 1px solid #333333;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.header.theme-theme2 .logo-text {
+  color: #ffffff;
+  font-family: 'Georgia', serif;
+  font-weight: 400;
+}
+
+.header.theme-theme2 .logo-icon {
+  color: #ffd700;
+}
+
+.header.theme-theme2 .nav-link {
+  color: #cccccc;
+  font-family: 'Georgia', serif;
+  font-weight: 400;
+}
+
+.header.theme-theme2 .nav-link:hover,
+.header.theme-theme2 .nav-link:focus {
+  color: #ffd700;
+  background-color: #2a2a2a;
+  outline: none;
+}
+
+.header.theme-theme2 .nav-link:focus-visible {
+  outline: 2px solid #ffd700;
+  outline-offset: 2px;
+}
+
+.header.theme-theme2 .nav-link.active {
+  color: #ffd700;
+  background-color: #333333;
+}
+
+/* Theme 3 - Vibrant Creative */
+.header.theme-theme3 {
+  background: linear-gradient(135deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4);
+  border-bottom: 3px solid #ff6b6b;
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+}
+
+.header.theme-theme3 .logo-text {
+  color: #ffffff;
+  font-family: 'Pacifico', cursive;
+  font-weight: 400;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.header.theme-theme3 .logo-icon {
+  color: #ffeb3b;
+  filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.header.theme-theme3 .nav-link {
+  color: #ffffff;
+  font-family: 'Fredoka One', cursive;
+  font-weight: 400;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+}
+
+.header.theme-theme3 .nav-link:hover,
+.header.theme-theme3 .nav-link:focus {
+  color: #ffeb3b;
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+  outline: none;
+}
+
+.header.theme-theme3 .nav-link:focus-visible {
+  outline: 2px solid #ffeb3b;
+  outline-offset: 2px;
+}
+
+.header.theme-theme3 .nav-link.active {
+  color: #ffeb3b;
+  background-color: rgba(255, 255, 255, 0.3);
+  transform: scale(1.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header-container {
+    padding: 0 1rem;
+    height: 70px;
+  }
+
+  .nav-list {
+    gap: 1rem;
+  }
+
+  .nav-link {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .logo-text {
+    font-size: 1.1rem;
+  }
+
+  .logo-icon {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-container {
+    flex-direction: column;
+    height: auto;
+    min-height: 70px;
+    padding: 0.5rem 1rem;
+    gap: 0.5rem;
+  }
+
+  .logo-section {
+    align-self: center;
+  }
+
+  .navigation {
+    order: 2;
+    flex-basis: auto;
+    justify-content: center;
+  }
+
+  .theme-selector-container {
+    order: 3;
+    align-self: center;
+  }
+
+  .nav-list {
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
