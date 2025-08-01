@@ -70,19 +70,6 @@ A sophisticated React application demonstrating dynamic theme switching with thr
 4. **Open your browser**
    Navigate to `http://localhost:3000` to view the application
 
-### Build for Production
-
-```bash
-npm run build
-```
-
-This creates an optimized production build in the `build` folder, ready for deployment.
-
-### Serve Production Build
-
-```bash
-npx serve -s build
-```
 
 ## 📁 Project Structure
 
@@ -210,10 +197,4 @@ npm test -- --coverage
 # Run tests in watch mode
 npm test -- --watch
 ```
-
-## 📦 Deployment
-
-### **Supported Platforms**
-- **Netlify**: Drag and drop deployment
-- **GitHub Pages**: Static hosting with gh-pages
 
